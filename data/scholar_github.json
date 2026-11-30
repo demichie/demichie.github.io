@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-23 07:16 UTC",
+  "last_updated": "2026-11-30 07:53 UTC",
   "scholar_recent_last_successful_update": "2026-11-23 07:16 UTC",
   "scholar_top_cited_last_successful_update": "2026-11-23 07:16 UTC",
-  "github_last_successful_update": "2026-11-23 07:16 UTC",
+  "github_last_successful_update": "2026-11-30 07:53 UTC",
   "scholar_profile": {
     "name": "M de' Michieli Vitturi",
     "affiliation": "Senior Researcher, Istituto Nazionale di Geofisica e Vulcanologia",
@@ -708,13 +708,6 @@
   ],
   "repositories": [
     {
-      "name": "IMEX_SfloW2D_dev",
-      "description": "No description provided.",
-      "url": "https://github.com/demichie/IMEX_SfloW2D_dev",
-      "stars": 0,
-      "language": "Fortran"
-    },
-    {
       "name": "elicipy2",
       "description": "Expert elicitation Python code",
       "url": "https://github.com/demichie/elicipy2",
@@ -739,7 +732,7 @@
       "name": "elicipy",
       "description": "Expert. elicitation Python code",
       "url": "https://github.com/demichie/elicipy",
-      "stars": 3,
+      "stars": 4,
       "language": "Python"
     },
     {
@@ -762,6 +755,13 @@
       "url": "https://github.com/demichie/OpenPDAC-12",
       "stars": 3,
       "language": "C++"
+    },
+    {
+      "name": "IMEX_SfloW2D_dev",
+      "description": "An open-source Fortran finite-volume solver for single- and two-layer geophysical flows, featuring IMEX time integration, multiphase physics, and OpenMP parallelism.",
+      "url": "https://github.com/demichie/IMEX_SfloW2D_dev",
+      "stars": 0,
+      "language": "Fortran"
     },
     {
       "name": "MrLavaLoba2",
@@ -1060,12 +1060,12 @@
     "openalex_enabled": false
   },
   "sync_status": {
-    "scholar_recent_ok": true,
-    "scholar_recent_source": "direct",
-    "scholar_recent_error": null,
-    "scholar_top_cited_ok": true,
-    "scholar_top_cited_source": "direct",
-    "scholar_top_cited_error": null,
+    "scholar_recent_ok": false,
+    "scholar_recent_source": "free_proxy",
+    "scholar_recent_error": "MaxTriesExceededException: Cannot Fetch from Google Scholar.; MaxTriesExceededException: Cannot Fetch from Google Scholar.",
+    "scholar_top_cited_ok": false,
+    "scholar_top_cited_source": "free_proxy",
+    "scholar_top_cited_error": "MaxTriesExceededException: Cannot Fetch from Google Scholar.; MaxTriesExceededException: Cannot Fetch from Google Scholar.",
     "publication_links_ok": true,
     "publication_links_error": null,
     "github_ok": true,
