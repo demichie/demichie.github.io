@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 07:53 UTC",
-  "scholar_recent_last_successful_update": "2026-11-23 07:16 UTC",
-  "scholar_top_cited_last_successful_update": "2026-11-23 07:16 UTC",
-  "github_last_successful_update": "2026-11-30 07:53 UTC",
+  "last_updated": "2026-12-07 07:47 UTC",
+  "scholar_recent_last_successful_update": "2026-12-07 07:47 UTC",
+  "scholar_top_cited_last_successful_update": "2026-12-07 07:47 UTC",
+  "github_last_successful_update": "2026-12-07 07:47 UTC",
   "scholar_profile": {
     "name": "M de' Michieli Vitturi",
     "affiliation": "Senior Researcher, Istituto Nazionale di Geofisica e Vulcanologia",
@@ -28,15 +28,15 @@
       "2019": 191,
       "2020": 219,
       "2021": 273,
-      "2022": 341,
+      "2022": 342,
       "2023": 277,
       "2024": 333,
-      "2025": 483,
-      "2026": 433
+      "2025": 484,
+      "2026": 443
     }
   },
   "metrics": {
-    "total_citations": 3505,
+    "total_citations": 3517,
     "h_index": 32,
     "i10_index": 78
   },
@@ -490,7 +490,7 @@
       "authors": "",
       "journal": "Celestial Mechanics and Dynamical Astronomy 90 (1), 57-85, 2004",
       "year": "2004",
-      "citations": 403,
+      "citations": 404,
       "doi": "10.1007/s10569-004-6593-5",
       "url": "https://doi.org/10.1007/s10569-004-6593-5",
       "link_source": "crossref",
@@ -545,7 +545,7 @@
       "authors": "",
       "journal": "Earth and Planetary Science Letters 553, 116658, 2021",
       "year": "2021",
-      "citations": 101,
+      "citations": 104,
       "doi": "10.1016/j.epsl.2020.116658",
       "url": "https://doi.org/10.1016/j.epsl.2020.116658",
       "link_source": "crossref",
@@ -651,6 +651,17 @@
       "link_match_score": 1.0
     },
     {
+      "title": "Tsunami risk management for crustal earthquakes and non-seismic sources in Italy",
+      "authors": "",
+      "journal": "La Rivista del Nuovo Cimento 44 (2), 69-144, 2021",
+      "year": "2021",
+      "citations": 51,
+      "doi": "10.1007/s40766-021-00016-9",
+      "url": "https://doi.org/10.1007/s40766-021-00016-9",
+      "link_source": "crossref",
+      "link_match_score": 1.0
+    },
+    {
       "title": "Ensemble-based data assimilation of volcanic ash clouds from satellite observations: application to the 24 December 2018 Mt. Etna explosive eruption",
       "authors": "",
       "journal": "Atmosphere 11 (4), 359, 2020",
@@ -658,17 +669,6 @@
       "citations": 51,
       "doi": "10.3390/atmos11040359",
       "url": "https://doi.org/10.3390/atmos11040359",
-      "link_source": "crossref",
-      "link_match_score": 1.0
-    },
-    {
-      "title": "Tsunami risk management for crustal earthquakes and non-seismic sources in Italy",
-      "authors": "",
-      "journal": "La Rivista del Nuovo Cimento 44 (2), 69-144, 2021",
-      "year": "2021",
-      "citations": 50,
-      "doi": "10.1007/s40766-021-00016-9",
-      "url": "https://doi.org/10.1007/s40766-021-00016-9",
       "link_source": "crossref",
       "link_match_score": 1.0
     },
@@ -764,6 +764,13 @@
       "language": "Fortran"
     },
     {
+      "name": "PLUME-MoM-TSM",
+      "description": "Volcanic plume integral model based on the TSM method of moments",
+      "url": "https://github.com/demichie/PLUME-MoM-TSM",
+      "stars": 3,
+      "language": "Fortran"
+    },
+    {
       "name": "MrLavaLoba2",
       "description": "Stochastic model for lava flows",
       "url": "https://github.com/demichie/MrLavaLoba2",
@@ -783,13 +790,6 @@
       "url": "https://github.com/demichie/WR-PCCU",
       "stars": 0,
       "language": "Python"
-    },
-    {
-      "name": "PLUME-MoM-TSM",
-      "description": "Volcanic plume integral model based on the TSM method of moments",
-      "url": "https://github.com/demichie/PLUME-MoM-TSM",
-      "stars": 3,
-      "language": "Fortran"
     },
     {
       "name": "MECHANICS_OF_GEOPHYSICAL_FLUIDS.",
@@ -1060,12 +1060,12 @@
     "openalex_enabled": false
   },
   "sync_status": {
-    "scholar_recent_ok": false,
+    "scholar_recent_ok": true,
     "scholar_recent_source": "free_proxy",
-    "scholar_recent_error": "MaxTriesExceededException: Cannot Fetch from Google Scholar.; MaxTriesExceededException: Cannot Fetch from Google Scholar.",
-    "scholar_top_cited_ok": false,
+    "scholar_recent_error": null,
+    "scholar_top_cited_ok": true,
     "scholar_top_cited_source": "free_proxy",
-    "scholar_top_cited_error": "MaxTriesExceededException: Cannot Fetch from Google Scholar.; MaxTriesExceededException: Cannot Fetch from Google Scholar.",
+    "scholar_top_cited_error": null,
     "publication_links_ok": true,
     "publication_links_error": null,
     "github_ok": true,
