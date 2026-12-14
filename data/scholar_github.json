@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07 07:47 UTC",
-  "scholar_recent_last_successful_update": "2026-12-07 07:47 UTC",
-  "scholar_top_cited_last_successful_update": "2026-12-07 07:47 UTC",
-  "github_last_successful_update": "2026-12-07 07:47 UTC",
+  "last_updated": "2026-12-14 13:46 UTC",
+  "scholar_recent_last_successful_update": "2026-12-14 13:46 UTC",
+  "scholar_top_cited_last_successful_update": "2026-12-14 13:46 UTC",
+  "github_last_successful_update": "2026-12-14 13:46 UTC",
   "scholar_profile": {
     "name": "M de' Michieli Vitturi",
     "affiliation": "Senior Researcher, Istituto Nazionale di Geofisica e Vulcanologia",
@@ -27,16 +27,16 @@
       "2018": 183,
       "2019": 191,
       "2020": 219,
-      "2021": 273,
+      "2021": 274,
       "2022": 342,
       "2023": 277,
       "2024": 333,
       "2025": 484,
-      "2026": 443
+      "2026": 450
     }
   },
   "metrics": {
-    "total_citations": 3517,
+    "total_citations": 3527,
     "h_index": 32,
     "i10_index": 78
   },
@@ -97,6 +97,17 @@
       "link_match_score": 1.0
     },
     {
+      "title": "Analysis and Modeling of Near-Field Tsunami-induced Tilt Signals at Coastal Broadband Seismometers at Stromboli Volcano, Italy",
+      "authors": "",
+      "journal": "European Geosciences Union General Assembly 2026 (EGU26), held 3-8 May, 2026 …, 2026",
+      "year": "2026",
+      "citations": 0,
+      "doi": "10.5194/egusphere-egu26-20139",
+      "url": "https://doi.org/10.5194/egusphere-egu26-20139",
+      "link_source": "crossref",
+      "link_match_score": 1.0
+    },
+    {
       "title": "Diffusion compaction coupling controls pore pressure dynamics in granular fluid flows",
       "authors": "",
       "journal": "arXiv preprint arXiv:2604.18462, 2026",
@@ -148,17 +159,6 @@
       "citations": 0,
       "doi": "10.5194/egusphere-egu26-10037",
       "url": "https://doi.org/10.5194/egusphere-egu26-10037",
-      "link_source": "crossref",
-      "link_match_score": 1.0
-    },
-    {
-      "title": "Analysis and Modeling of Near-Field Tsunami-induced Tilt Signals at Coastal Broadband Seismometers at Stromboli Volcano, Italy",
-      "authors": "",
-      "journal": "EGU26, 2026",
-      "year": "2026",
-      "citations": 0,
-      "doi": "10.5194/egusphere-egu26-20139",
-      "url": "https://doi.org/10.5194/egusphere-egu26-20139",
       "link_source": "crossref",
       "link_match_score": 1.0
     },
@@ -319,6 +319,17 @@
       "link_match_score": 1.0
     },
     {
+      "title": "Analysis and Modeling of Near-Field Tsunami-induced Tilt Signals at Coastal Broadband Seismometers at Stromboli Volcano, Italy",
+      "authors": "",
+      "journal": "European Geosciences Union General Assembly 2026 (EGU26), held 3-8 May, 2026 …, 2026",
+      "year": "2026",
+      "citations": 0,
+      "doi": "10.5194/egusphere-egu26-20139",
+      "url": "https://doi.org/10.5194/egusphere-egu26-20139",
+      "link_source": "crossref",
+      "link_match_score": 1.0
+    },
+    {
       "title": "Diffusion compaction coupling controls pore pressure dynamics in granular fluid flows",
       "authors": "",
       "journal": "arXiv preprint arXiv:2604.18462, 2026",
@@ -370,17 +381,6 @@
       "citations": 0,
       "doi": "10.5194/egusphere-egu26-10037",
       "url": "https://doi.org/10.5194/egusphere-egu26-10037",
-      "link_source": "crossref",
-      "link_match_score": 1.0
-    },
-    {
-      "title": "Analysis and Modeling of Near-Field Tsunami-induced Tilt Signals at Coastal Broadband Seismometers at Stromboli Volcano, Italy",
-      "authors": "",
-      "journal": "EGU26, 2026",
-      "year": "2026",
-      "citations": 0,
-      "doi": "10.5194/egusphere-egu26-20139",
-      "url": "https://doi.org/10.5194/egusphere-egu26-20139",
       "link_source": "crossref",
       "link_match_score": 1.0
     },
@@ -501,7 +501,7 @@
       "authors": "",
       "journal": "Journal of Volcanology and Geothermal Research 326, 2-25, 2016",
       "year": "2016",
-      "citations": 173,
+      "citations": 174,
       "doi": "10.1016/j.jvolgeores.2016.01.017",
       "url": "https://doi.org/10.1016/j.jvolgeores.2016.01.017",
       "link_source": "crossref",
@@ -534,7 +534,7 @@
       "authors": "",
       "journal": "Nature Communications 12 (1), 4213, 2021",
       "year": "2021",
-      "citations": 111,
+      "citations": 112,
       "doi": "10.1038/s41467-021-24420-1",
       "url": "https://doi.org/10.1038/s41467-021-24420-1",
       "link_source": "crossref",
@@ -545,7 +545,7 @@
       "authors": "",
       "journal": "Earth and Planetary Science Letters 553, 116658, 2021",
       "year": "2021",
-      "citations": 104,
+      "citations": 105,
       "doi": "10.1016/j.epsl.2020.116658",
       "url": "https://doi.org/10.1016/j.epsl.2020.116658",
       "link_source": "crossref",
@@ -567,7 +567,7 @@
       "authors": "",
       "journal": "Nature communications 7 (1), 13402, 2016",
       "year": "2016",
-      "citations": 94,
+      "citations": 95,
       "doi": "10.1038/ncomms13402",
       "url": "https://doi.org/10.1038/ncomms13402",
       "link_source": "crossref",
@@ -629,6 +629,17 @@
       "link_match_score": 1.0
     },
     {
+      "title": "Tsunami risk management for crustal earthquakes and non-seismic sources in Italy",
+      "authors": "",
+      "journal": "La Rivista del Nuovo Cimento 44 (2), 69-144, 2021",
+      "year": "2021",
+      "citations": 52,
+      "doi": "10.1007/s40766-021-00016-9",
+      "url": "https://doi.org/10.1007/s40766-021-00016-9",
+      "link_source": "crossref",
+      "link_match_score": 1.0
+    },
+    {
       "title": "Dynamics of shallow hydrothermal eruptions: new insights from Vulcano’s Breccia di Commenda eruption",
       "authors": "",
       "journal": "Bulletin of Volcanology 80 (12), 83, 2018",
@@ -647,17 +658,6 @@
       "citations": 52,
       "doi": "10.1038/srep39620",
       "url": "https://doi.org/10.1038/srep39620",
-      "link_source": "crossref",
-      "link_match_score": 1.0
-    },
-    {
-      "title": "Tsunami risk management for crustal earthquakes and non-seismic sources in Italy",
-      "authors": "",
-      "journal": "La Rivista del Nuovo Cimento 44 (2), 69-144, 2021",
-      "year": "2021",
-      "citations": 51,
-      "doi": "10.1007/s40766-021-00016-9",
-      "url": "https://doi.org/10.1007/s40766-021-00016-9",
       "link_source": "crossref",
       "link_match_score": 1.0
     },
